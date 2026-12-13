@@ -1,0 +1,26 @@
+# Git settings
+
+# Auto detect text files and perform LF normalization
+* text=auto eol=lf
+
+#
+# The above will handle all files NOT found below
+#
+
+# Documentation
+*.md    text eol=lf diff=markdown
+LICENSE text eol=lf
+
+# Configs
+.gitattributes text eol=lf
+
+# Ignore files (like .prettierignore or .gitignore)
+*.*ignore text eol=lf
+
+#
+# Exclude files from exporting
+#
+
+.gitattributes export-ignore
+*.*ignore      export-ignore
+/README.md     export-ignore
