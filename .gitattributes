@@ -7,11 +7,15 @@
 # The above will handle all files NOT found below
 #
 
+# Source code
+*.json text eol=lf
+
 # Documentation
 *.md    text eol=lf diff=markdown
 LICENSE text eol=lf
 
 # Configs
+.editorconfig  text eol=lf
 .gitattributes text eol=lf
 
 # Ignore files (like .prettierignore or .gitignore)
@@ -21,6 +25,8 @@ LICENSE text eol=lf
 # Exclude files from exporting
 #
 
+.vscode/**     export-ignore
+.editorconfig  export-ignore
 .gitattributes export-ignore
 *.*ignore      export-ignore
 /README.md     export-ignore
