@@ -1,0 +1,28 @@
+{
+  "name": "@bebehr/acme",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A Company that Makes Everything",
+  "homepage": "https://github.com/bebehr/acme#readme",
+  "bugs": {
+    "url": "https://github.com/bebehr/acme/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bebehr/acme.git"
+  },
+  "license": "MIT",
+  "author": "bebehr (https://github.com/bebehr)",
+  "type": "module",
+  "scripts": {
+    "lint": "npm run lint:editorconfig",
+    "lint:editorconfig": "editorconfig-checker",
+    "qa": "npm run lint"
+  },
+  "devDependencies": {
+    "editorconfig-checker": "^6.2.0"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  }
+}

@@ -2,6 +2,9 @@
 composer.phar
 /vendor/
 
+# Node
+/node_modules/
+
 # Visual Studio Code
 .vscode/**
 !.vscode/extensions.json
