@@ -8,6 +8,9 @@
 #
 
 # Source code
+*.js   text eol=lf
+*.mjs  text eol=lf
+*.cjs  text eol=lf
 *.json text eol=lf
 
 # Documentation
@@ -19,6 +22,10 @@ LICENSE text eol=lf
 .gitattributes    text eol=lf
 package-lock.json text eol=lf -diff
 
+# RC files (like .babelrc or .eslintrc)
+*.*rc text eol=lf
+
+
 # Ignore files (like .prettierignore or .gitignore)
 *.*ignore text eol=lf
 
@@ -29,5 +36,7 @@ package-lock.json text eol=lf -diff
 .vscode/**     export-ignore
 .editorconfig  export-ignore
 .gitattributes export-ignore
+*.config.mjs   export-ignore
 *.*ignore      export-ignore
+*.*rc          export-ignore
 /README.md     export-ignore
